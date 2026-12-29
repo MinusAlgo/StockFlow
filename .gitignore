@@ -40,3 +40,5 @@ auth.json
 *.pem
 *.key
 *.sql
+# Backup files
+*.bak

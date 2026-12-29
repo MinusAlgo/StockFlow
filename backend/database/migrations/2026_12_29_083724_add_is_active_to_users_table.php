@@ -14,9 +14,6 @@ return new class extends Migration
                 ->default(true)
                 ->after('role');
 
-            $table->unsignedInteger('session_version')
-                ->default(1);
-
         });
     }
 
@@ -24,10 +21,7 @@ return new class extends Migration
     {
         Schema::table('users', function (Blueprint $table) {
 
-            $table->dropColumn([
-                'is_active',
-                'session_version'
-            ]);
+            $table->dropColumn('is_active');
 
         });
     }

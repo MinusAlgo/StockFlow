@@ -39,9 +39,9 @@ export default function Settings() {
   useEffect(() => {
     api.get("/user")
       .then((response) => {
-        setUser(response.data.user);
+        setUser(response.data);
         setName(response.data.name);
-        updateAuthUser(response.data.user);
+        updateAuthUser(response.data);
       })
       .catch(() => {
         setError("Unable to load profile.");
